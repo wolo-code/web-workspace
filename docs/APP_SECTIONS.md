@@ -46,7 +46,7 @@ OpenStreetMap caps manual and automatic zoom at level 19. Switching from a deepe
 
 ## Country and regional choices in city selectors
 
-Nearby and matching-city lists show each shared geographic path once, with dotted branches to the city buttons. A standalone result shows its full path, and each grouped button has its full path as its accessible name.
+Nearby and matching-city lists show each shared geographic path once, with dotted branches to the city buttons. A standalone result shows its full path, and each grouped button has its full path as its accessible name. Each **City Result Button** bolds the city name at the end of the path. **Google Maps City Results** have a lightly tinted group with **Google Maps Attribution** at the bottom.
 
 Map View place search uses a city as the code reference when a registered city grid covers the selected position. The country or regional reference is the fallback.
 
