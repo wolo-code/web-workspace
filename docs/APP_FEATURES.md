@@ -35,6 +35,8 @@ Bottom notifications stay above modal dialogs and their dimmed overlay so modal 
 
 In **Wolo Code Input View**, **Input City Status** prompts for a city, a region, or the full Wolo Code when a three-word code needs a reference. The **Wolo Code Proceed Button** dims and ignores taps and Enter until the code or reference changes. Holding it can decode from the GPS city center or an unambiguous match for the IP city and country. The **Location Wolo Label View** shows the detected city and the entered words. The address and external map actions open the decoded location. Saved Wolo Codes, links, and labels require a published reference. Editable fields retain the caret while static text hides it.
 
+In **Wolo Code Input View**, **Search cities** in **Choose city or region** also shows **Google Maps City Results** when online. Choosing a city outside the Wolo registry opens **City Place Search Input**. Google Places suggestions and free-text searches favor that city. **Use Wolo Code** restores the previous code draft, and selecting a place opens Map View.
+
 ### 1. Primary Map Experience
 
 The map info window scrolls when its content exceeds the available width or height, keeping the Wolo Code and location actions accessible on macOS Safari and in small map views.
