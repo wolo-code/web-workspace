@@ -48,13 +48,15 @@ OpenStreetMap caps manual and automatic zoom at level 19. Switching from a deepe
 
 Nearby and matching-city lists show each shared geographic path once, with dotted branches to the city buttons. A standalone result shows its full path, and each grouped button has its full path as its accessible name. Each **City Result Button** gives the final city name a distinct bold weight and keeps the preceding parts of the backslash-separated path regular. **Google Maps City Results** have a lightly tinted group with **Google Maps Attribution** at the bottom.
 
+The **Full City Path Tooltip** shows the full backslash-separated path on hover for a **City Result Button** or a city row in **Input Previous City Popup** when the visible label omits some of the path.
+
 Map View place search uses a city as the code reference when a registered city grid covers the selected position. The country or regional reference is the fallback.
 
 The nearby, matching-name, and previous-city dialogs share the **Cities** and **Regions** tabs in `CityRegionOptions.php`. The tabs use the centered pipe, fading underline, and keyboard controls of **Info Full View**. **Search cities** looks up registered cities and **Search regions or countries** filters the region registry by name and alias. The current reference is highlighted when available, and previous cities and regional references appear in their respective tabs. Both search fields use underline-only styling. Switching tabs keeps the picker’s top, width, and shared controls fixed as its height adapts.
 
 The previous-city and nearby versions of **Choose city or region** open with the **City** and **Region** tabs at the top. The **Anchor Icon** and **Close Button** have matching visible insets from the top and their respective side edges. Selecting a region that covers the map pin uses the pin's calculated index. Selecting another region pre-fills its name in the **Wolo Code Input** and positions the cursor for index entry. Calculated and previous regional references retain the outlined monospace index badge.
 
-The **City** and **Region** tabs, search fields, and result lists stay centered in **Choose city or region** whether the list scrolls or fits. In dark mode, the selected tab has an accent-tinted background. Keyboard focus adds an inset outline.
+The **City** and **Region** tabs, search fields, and result lists stay centered in **Choose city or region** whether the list scrolls or fits. The dark-mode tab headers are transparent, with accent text and a fading underline for the selected tab. Keyboard focus adds an inset outline.
 
 Hover over or keyboard-focus the **Code Reference Info Icon** at the bottom right of **Choose city or region** to reveal the **Code Reference Hint**. The icon has equal bottom and side insets. The hint opens beside the trigger with a pointer, a centered **Code Reference Hint Icon**, and a divider between two paragraphs that share the same typography and omit closing full stops. In the second paragraph, “Their use” starts a new line.
 
