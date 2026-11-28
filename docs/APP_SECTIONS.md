@@ -10,7 +10,7 @@ Direct Wolo Code, coordinate and route links skip the first-run Info notice and 
 
 Press Enter in the Wolo Code field to run Go. Shift+Enter inserts a line break.
 
-**Input Mode Button** sits inside the **Input Box** and shares the active text field's underline. It shows the current mode as an icon and opens **Input Mode Picker**, an icon-only two-by-two grid for Wolo Code, Place Search, DIGIPIN, and Plus Code. Hover and selection use subtle circular highlights. The icons keep accessible names and hover tooltips. Selecting a mode focuses its input. The code modes share a draft and recognize pasted code formats automatically.
+**Input Mode Button** sits inside **Input Box** and shares the active text field's underline. The width stays steady while typing or switching modes. The button shows the current mode as an icon and opens **Input Mode Picker** in an animated arc above it. Four circular buttons offer Wolo Code, Place Search, DIGIPIN, and Plus Code, with hover and selection highlights. The icons keep accessible names and hover tooltips. Selecting a mode focuses its input. Escape returns focus to **Input Mode Button**. The code modes share a draft and recognize pasted code formats automatically.
 
 **Search cities** in **Choose city or region** shows **Google Maps City Results** below registered matches when Google Places is available. Choosing a city outside the registry displays it in **Input City Hint** and replaces **Wolo Code Input** with **City Place Search Input**. It shows Google Places suggestions biased toward that city, using the same SearchBox as **Place Search Input**. Select a suggestion or use the **Wolo Code Proceed Button** to open results in Map View. Select a code mode in **Input Mode Picker** to return to the draft.
 
