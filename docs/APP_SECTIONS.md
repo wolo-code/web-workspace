@@ -10,7 +10,7 @@ Direct Wolo Code, coordinate and route links skip the first-run Info notice and 
 
 Press Enter in the Wolo Code field to run Go. Shift+Enter inserts a line break.
 
-**Input Mode Button** sits inside the **Input Box** and shares the active text field's underline. It shows the current mode as an icon and opens **Input Mode Picker**, an icon-only two-by-two grid for Wolo Code, Place Search, DIGIPIN, and Plus Code. The icons keep accessible names and hover tooltips. Selecting a mode focuses its input. The code modes share a draft and recognize pasted code formats automatically.
+**Input Mode Button** sits inside the **Input Box** and shares the active text field's underline. It shows the current mode as an icon and opens **Input Mode Picker**, an icon-only two-by-two grid for Wolo Code, Place Search, DIGIPIN, and Plus Code. Hover and selection use subtle circular highlights. The icons keep accessible names and hover tooltips. Selecting a mode focuses its input. The code modes share a draft and recognize pasted code formats automatically.
 
 **Search cities** in **Choose city or region** shows **Google Maps City Results** below registered matches when Google Places is available. Choosing a city outside the registry displays it in **Input City Hint** and replaces **Wolo Code Input** with **City Place Search Input**. It shows Google Places suggestions biased toward that city, using the same SearchBox as **Place Search Input**. Select a suggestion or use the **Wolo Code Proceed Button** to open results in Map View. Select a code mode in **Input Mode Picker** to return to the draft.
 
@@ -31,6 +31,8 @@ Tap **Info** to open the Info modal. Hold **Info** for half a second to show the
 Any key press dismisses the **Input Icon Guide**. Holding the **Wolo Code Proceed Button** (Go) on the decode page or the **Search Map Button** in the **Unrecognized Code Dialog** prevents the guide from opening automatically again in that browser. Select **show guide** in **Info Modal View** to reopen it.
 
 The **Info Code Reference Note** in **Info Full View** appears below the City and Region format panels and stays visible across both tabs.
+
+**Supported Languages** in **Info Full View** lists English below the usage steps. The **City** and **Region** tab headers are transparent in light and dark mode.
 
 ## Map View: camera navigation
 
