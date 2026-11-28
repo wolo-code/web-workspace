@@ -34,6 +34,10 @@ The **Info Code Reference Note** in **Info Full View** appears below the City an
 
 **Supported Languages** in **Info Full View** lists English below the usage steps. The **City** and **Region** tab headers are transparent in light and dark mode.
 
+## Unexpected Error Dialog
+
+**Crash Reload Countdown** starts at five seconds when the first crash prompt in a tab becomes visible. The app clears its cache and reloads once. If the crash returns, the dialog shows **Clear cache & reload** and the support contact. Manual reload or opening the stack trace stops the countdown.
+
 ## Map View: camera navigation
 
 Wolo map links accept `?zoom=17` and keep the requested zoom within the map’s supported range. Without a valid zoom, links open two levels below the active map source’s maximum. The dialog shown when opening a link has its Close button at the top right.
