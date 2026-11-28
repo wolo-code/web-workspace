@@ -10,9 +10,11 @@ Direct Wolo Code, coordinate and route links skip the first-run Info notice and 
 
 Press Enter in the Wolo Code field to run Go. Shift+Enter inserts a line break.
 
-**Input Mode Button** sits beside **Wolo Code Input** and shows the current mode as an icon. It opens **Input Mode Picker**, a two-by-two grid for Wolo Code, Place Search, DIGIPIN, and Plus Code. Selecting a mode focuses its input. The code modes share a draft and recognize pasted code formats automatically.
+**Input Mode Button** sits inside the **Input Box** and shares the active text field's underline. It shows the current mode as an icon and opens **Input Mode Picker**, an icon-only two-by-two grid for Wolo Code, Place Search, DIGIPIN, and Plus Code. The icons keep accessible names and hover tooltips. Selecting a mode focuses its input. The code modes share a draft and recognize pasted code formats automatically.
 
 **Search cities** in **Choose city or region** shows **Google Maps City Results** below registered matches when Google Places is available. Choosing a city outside the registry displays it in **Input City Hint** and replaces **Wolo Code Input** with **City Place Search Input**. It shows Google Places suggestions biased toward that city, using the same SearchBox as **Place Search Input**. Select a suggestion or use the **Wolo Code Proceed Button** to open results in Map View. Select a code mode in **Input Mode Picker** to return to the draft.
+
+**Google Places Suggestions** use dark result rows below **City Place Search Input** and **Place Search Input** in dark mode, with a distinct hover or keyboard-selected row.
 
 **Input City Status** appears below **Input City Hint** when the three words need a city or region. The city feedback and the instruction to choose a reference or enter the full code have their own lines and wrap on narrow screens. The **Wolo Code Proceed Button** dims and blocks taps and Enter until the code or reference changes. Holding it can decode using the GPS city center or an unambiguous match for the IP city and country. The **Location Wolo Label View** shows the detected city and the entered words. Wolo links and labels require a published reference. Static text hides the caret while editable fields such as **Wolo Code Input** retain it.
 

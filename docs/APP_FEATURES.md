@@ -37,7 +37,7 @@ In **Wolo Code Input View**, **Input City Status** prompts for a city, a region,
 
 In **Wolo Code Input View**, **Search cities** in **Choose city or region** also shows **Google Maps City Results** when online. A tinted group distinguishes those matches and includes **Google Maps Attribution** at the bottom. Each **City Result Button** uses a distinct bold weight for the final city name in its backslash-separated path. **Input Previous City Popup** also bolds city names. The **Full City Path Tooltip** reveals paths omitted from visible city labels on hover. Dark-mode **City** and **Region** tabs use transparent headers, with accent text and a fading underline marking the selected tab. Choosing a city outside the Wolo registry opens **City Place Search Input**. Google Places suggestions and free-text searches favor that city, and selecting a place opens Map View.
 
-**Input Mode Button** shows the active mode as an icon beside the input. **Input Mode Picker** offers Wolo Code, Place Search, DIGIPIN, and Plus Code. Place Search uses the selected city when its location is available. The code modes share the same draft and recognize pasted code formats automatically.
+**Input Mode Button** shows the active mode as an icon inside **Input Box**. The icon-only **Input Mode Picker** offers Wolo Code, Place Search, DIGIPIN, and Plus Code. Place Search uses the selected city when its location is available. The code modes share the same draft and recognize pasted code formats automatically. **Google Places Suggestions** follow the dark theme in search mode and Map View.
 
 ### 1. Primary Map Experience
 
