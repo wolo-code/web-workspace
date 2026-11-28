@@ -48,7 +48,7 @@ OpenStreetMap caps manual and automatic zoom at level 19. Switching from a deepe
 
 Nearby and matching-city lists show each shared geographic path once, with dotted branches to the city buttons. A standalone result shows its full path, and each grouped button has its full path as its accessible name. Each **City Result Button** gives the final city name a distinct bold weight and keeps the preceding parts of the backslash-separated path regular. **Google Maps City Results** have a lightly tinted group with **Google Maps Attribution** at the bottom.
 
-The **Full City Path Tooltip** shows the full backslash-separated path on hover for a **City Result Button** or a city row in **Input Previous City Popup** when the visible label omits some of the path.
+City rows in **Input Previous City Popup** show their city name in bold. The **Full City Path Tooltip** shows the full backslash-separated path on hover for a **City Result Button** or a city row in **Input Previous City Popup** when the visible label omits some of the path.
 
 Map View place search uses a city as the code reference when a registered city grid covers the selected position. The country or regional reference is the fallback.
 
