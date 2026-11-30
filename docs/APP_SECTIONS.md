@@ -32,7 +32,7 @@ Any key press dismisses the **Input Icon Guide**. Holding the **Wolo Code Procee
 
 The **Info Code Reference Note** in **Info Full View** appears below the City and Region format panels and stays visible across both tabs.
 
-**Supported Languages** in **Info Full View** lists English below the usage steps. The **City** and **Region** tab headers are transparent in light and dark mode.
+**Supported Languages** in **Info Full View** sits below the usage steps. **Supported Language Tags** use subtle, rounded labels in light and dark mode. The English tag stays in place when switching between the **City** and **Region** tabs. Both tab headers are transparent in either theme.
 
 ## Unexpected Error Dialog
 
