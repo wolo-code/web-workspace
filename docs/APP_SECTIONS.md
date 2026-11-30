@@ -32,7 +32,7 @@ Any key press dismisses the **Input Icon Guide**. Holding the **Wolo Code Procee
 
 The **Info Code Reference Note** in **Info Full View** appears below the City and Region format panels and stays visible across both tabs.
 
-**Supported Languages** in **Info Full View** sits below the usage steps. **Supported Language Tags** use subtle, rounded labels in light and dark mode. The English tag stays in place when switching between the **City** and **Region** tabs. In light mode, both labels have extra padding, the labels and pipe use accent text, and a square accent outline marks the selected label.
+**Supported Languages** in **Info Full View** sits below the usage steps. **Supported Language Tags** use subtle, rounded labels in light and dark mode. The English tag stays in place when switching between the **City** and **Region** tabs. In light mode, both labels have extra padding, the labels and pipe use accent text, and four accent corners frame the selected label, with a gap on each side.
 
 ## Unexpected Error Dialog
 
@@ -66,7 +66,7 @@ The nearby, matching-name, and previous-city dialogs share the **Cities** and **
 
 The previous-city and nearby versions of **Choose city or region** open with the **City** and **Region** tabs at the top. The **Anchor Icon** and **Close Button** have matching visible insets from the top and their respective side edges. Selecting a region that covers the map pin uses the pin's calculated index. Selecting another region pre-fills its name in the **Wolo Code Input** and positions the cursor for index entry. Calculated and previous regional references retain the outlined monospace index badge.
 
-The **City** and **Region** tabs, search fields, and result lists stay centered in **Choose city or region** whether the list scrolls or fits. In light mode, both labels have extra padding, the labels and pipe use accent text, and a square accent outline marks the selected label. In dark mode, the selected tab uses accent text over a transparent header. The fading underline marks selection in both themes. Keyboard focus adds an inset outline.
+The **City** and **Region** tabs, search fields, and result lists stay centered in **Choose city or region** whether the list scrolls or fits. In light mode, both labels have extra padding, the labels and pipe use accent text, and four accent corners frame the selected label, with a gap on each side. In dark mode, the selected tab uses accent text over a transparent header. The fading underline marks selection in both themes. Keyboard focus adds an inset outline.
 
 Hover over or keyboard-focus the **Code Reference Info Icon** at the bottom right of **Choose city or region** to reveal the **Code Reference Hint**. The icon has equal bottom and side insets. The hint opens beside the trigger with a pointer, a centered **Code Reference Hint Icon**, and a divider between two paragraphs that share the same typography and omit closing full stops. In the second paragraph, “Their use” starts a new line.
 
