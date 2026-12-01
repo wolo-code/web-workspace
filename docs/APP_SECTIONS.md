@@ -102,6 +102,10 @@ Local bookmarks have an info icon in the top-left corner. Clicking it shows stor
 
 Guide captions: the decode scanner and its parent stay above the guide overlay. In **Wolo Code Input View**, the **Input Icon Guide** displays “Input mode” below the **Input Mode Button**. Scan and Saved captions appear above their decode buttons; the map Saved caption appears below its bookmark button. Previous stays enabled during the guide even when city history is empty; its normal availability returns after dismissal. Static copyright footer text hides the browser caret without affecting input cursors. In map views, the copyright year link is white with a dark shadow for contrast over map tiles.
 
+The Input Icon Guide keeps the Input City Hint, Input City Source Controls, Input Box and Wolo Code Proceed Button in their live positions in Wolo Code Input View. The Account Button and Camera D-pad also keep their positions when the guide opens or fades out. The **Map Search Cluster** (`#map_search_cluster`) uses one responsive position in the live map and Input Icon Guide, including the top safe-area inset. The Place Search Input, Map Previous City Button, Map Scan Button and Map Proceed Button keep their positions as the guide fades out.
+
+The **Map Scan Button** (`#map_code_scan_button`) opens **Wolo Code Scan Dialog** from the right edge of **Place Search Input**.
+
 The Map View scanner and search artwork use the primary accent (#69B7CF). Both Map View and Wolo Code Input View use `Scan.svg`, a scanner icon with four corner markers and a centered filled rounded rectangle.
 
 The profile artwork (default icon and signed-in avatar) is 42px with a padded tap target. Narrow Map View centers the bookmark and profile horizontally in the spaces beside the logo and vertically in the header. The logo fits between the reserved control spaces.
