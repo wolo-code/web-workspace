@@ -104,6 +104,8 @@ Guide captions: the decode scanner and its parent stay above the guide overlay. 
 
 The Input Icon Guide keeps the Input City Hint, Input City Source Controls, Input Box and Wolo Code Proceed Button in their live positions in Wolo Code Input View. The Account Button and Camera D-pad also keep their positions when the guide opens or fades out. The **Map Search Cluster** (`#map_search_cluster`) uses one responsive position in the live map and Input Icon Guide, including the top safe-area inset. The Place Search Input, Map Previous City Button, Map Scan Button and Map Proceed Button keep their positions as the guide fades out.
 
+In **Wolo Code Input View**, the **Guide City Example** (`#decode_guide_city_example`) displays Bengaluru with an “Example city” caption in the **Input City Hint** while the **Input Icon Guide** is open. Dismissing the guide restores the live city and **Input City Status**.
+
 The **Map Scan Button** (`#map_code_scan_button`) opens **Wolo Code Scan Dialog** from the right edge of **Place Search Input**.
 
 The Map View scanner and search artwork use the primary accent (#69B7CF). Both Map View and Wolo Code Input View use `Scan.svg`, a scanner icon with four corner markers and a centered filled rounded rectangle.

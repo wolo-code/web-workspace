@@ -241,6 +241,8 @@ Guide captions: the decode scanner and its parent stay above the guide overlay. 
 
 The Input Icon Guide keeps the Input City Hint, Input City Source Controls, Input Box and Wolo Code Proceed Button in their live positions in Wolo Code Input View. The Account Button and Camera D-pad also keep their positions when the guide opens or fades out. The Map Search Cluster uses one responsive position in the live map and Input Icon Guide, including the top safe-area inset. The Place Search Input, Map Previous City Button, Map Scan Button and Map Proceed Button keep their positions as the guide fades out.
 
+The **Input Icon Guide** uses Bengaluru as its fixed **Guide City Example** in **Wolo Code Input View**. The “Example city” caption identifies the city used in the demonstration. The live **Input City Hint** and **Input City Status** return when the guide closes.
+
 The Map View scanner and search artwork use the primary accent (#69B7CF). Both Map View and Wolo Code Input View use `Scan.svg`, a scanner icon with four corner markers and a centered filled rounded rectangle.
 
 The profile artwork (default icon and signed-in avatar) is 42px with a padded tap target. Narrow Map View centers the bookmark and profile horizontally in the spaces beside the logo and vertically in the header. The logo fits between the reserved control spaces.
