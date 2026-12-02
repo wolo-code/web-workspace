@@ -170,9 +170,13 @@ The Top Bar Loader stays visible through the Input Icon Guide’s full closing f
 
 The Wolo Code Scan Dialog reads landscape labels from native camera pixels and can straighten a slightly tilted label. Label Edit View opens after one high-confidence read or two matching three-word reads in the same region, with one missed frame allowed. Gallery reads the detected code box first and can retry with sparse-text OCR. Label Edit View shows the city and words while optional details finish reading. A successful capture shows the message "Please verify the code below". Review the fields and choose Go to open the address.
 
+## Site Header
+
+The **Header Slogan** reads **Word-Based Address** and links to the app.
+
 ## About
 
-The `/about` marketing page is linked as **About**. Its **Intro** section explains what Wolo Code does. The **Wolo Code demo** appears after the opening text and before the illustration, with a portrait poster, playback controls, and English captions. It starts muted once half the video is visible, subject to browser autoplay settings and the visitor's reduced-motion preference. The **Sound Button** shows a white speaker on a gray circle, with a cross when muted. On wide screens it sits outside the right edge, 14 px above the video's bottom edge, to align with the playback controls. On narrow screens it sits inside the upper-right corner. Its label is **Unmute** or **Mute**, depending on the player's sound state.
+The `/about` marketing page is linked as **About**. Its **Intro** section explains how Wolo Code converts map locations into word-based address codes. The **Wolo Code demo** appears after the opening text and before the illustration, with a portrait poster, playback controls, and English captions. It starts muted once half the video is visible, subject to browser autoplay settings and the visitor's reduced-motion preference. The **Sound Button** shows a white speaker on a gray circle, with a cross when muted. On wide screens it sits outside the right edge, 14 px above the video's bottom edge, to align with the playback controls. On narrow screens it sits inside the upper-right corner. Its label is **Unmute** or **Mute**, depending on the player's sound state.
 
 ## GIS Integration Guide (marketing page)
 
@@ -184,7 +188,7 @@ The `/gis_integration` page is linked from the site menu as **GIS integration**.
 
 ## App Launch
 
-The **Launch Illustration** and **Wolo Code Examples** appear in the hero on `/press_release/launch`. On narrow screens the illustration sits above the introduction and the **Get the app** link. Every example uses three equally wide word tiles with a faint background.
+The **Launch Headline** reads **Word-Based Address**. The **Launch Illustration** and **Wolo Code Examples** appear in the hero on `/press_release/launch`. On narrow screens the illustration sits above the introduction and the **Get the app** link. Every example uses three equally wide word tiles with a faint background.
 
 ## Technical Paper
 
