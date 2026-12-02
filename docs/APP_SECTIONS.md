@@ -170,6 +170,10 @@ The Top Bar Loader stays visible through the Input Icon Guide’s full closing f
 
 The Wolo Code Scan Dialog reads landscape labels from native camera pixels and can straighten a slightly tilted label. Label Edit View opens after one high-confidence read or two matching three-word reads in the same region, with one missed frame allowed. Gallery reads the detected code box first and can retry with sparse-text OCR. Label Edit View shows the city and words while optional details finish reading. A successful capture shows the message "Please verify the code below". Review the fields and choose Go to open the address.
 
+## About
+
+The `/about` marketing page is linked as **About**. Its **Intro** section explains what Wolo Code does and shows an illustration.
+
 ## GIS Integration Guide (marketing page)
 
 The `/gis_integration` page is linked from the site menu as **GIS integration**. **Schedule a meeting** opens the Google Calendar appointment page. **Download the PDF** saves `/gis-integration-guide.pdf` as `wolo-gis-and-location-platform-integration-guide.pdf`, which also links to the appointment page. **Discuss your integration** lists the details to share by email. The appointment scheduler also has a short URL at `/meet`.
