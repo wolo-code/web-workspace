@@ -172,7 +172,7 @@ The Wolo Code Scan Dialog reads landscape labels from native camera pixels and c
 
 ## About
 
-The `/about` marketing page is linked as **About**. Its **Intro** section explains what Wolo Code does and shows an illustration.
+The `/about` marketing page is linked as **About**. Its **Intro** section explains what Wolo Code does. The **Wolo Code demo** appears after the opening text and before the illustration, with a portrait poster, playback controls, and English captions.
 
 ## GIS Integration Guide (marketing page)
 
