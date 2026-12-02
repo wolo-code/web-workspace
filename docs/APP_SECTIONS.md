@@ -172,7 +172,7 @@ The Wolo Code Scan Dialog reads landscape labels from native camera pixels and c
 
 ## About
 
-The `/about` marketing page is linked as **About**. Its **Intro** section explains what Wolo Code does. The **Wolo Code demo** appears after the opening text and before the illustration, with a portrait poster, playback controls, and English captions. It starts muted once half the video is visible, subject to browser autoplay settings and the visitor's reduced-motion preference. The **Sound Button** shows a crossed-out speaker when muted. It sits just outside the lower-right corner of the video on wide screens and inside the upper-right corner on narrow screens. Its label is **Unmute** or **Mute**, depending on the player's sound state.
+The `/about` marketing page is linked as **About**. Its **Intro** section explains what Wolo Code does. The **Wolo Code demo** appears after the opening text and before the illustration, with a portrait poster, playback controls, and English captions. It starts muted once half the video is visible, subject to browser autoplay settings and the visitor's reduced-motion preference. The **Sound Button** shows a white speaker on a gray circle, with a cross when muted. On wide screens it sits outside the right edge, 14 px above the video's bottom edge, to align with the playback controls. On narrow screens it sits inside the upper-right corner. Its label is **Unmute** or **Mute**, depending on the player's sound state.
 
 ## GIS Integration Guide (marketing page)
 
