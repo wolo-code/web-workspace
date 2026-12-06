@@ -182,6 +182,8 @@ The `/about` marketing page is linked as **About**. Its **Intro** section explai
 
 **Intro** presents three app options before the **Wolo Code demo**, and **Get Wolo Code** repeats them at the end of **About**. **Get it on Google Play** opens the Android store listing and displays **PWA** beneath the badge. **Open web app** opens the browser app at `/`, with a **Wireframe Globe** beside the label on a blue tile that adapts to the site theme and **No install required** beneath the tile. The gray **App Store** badge displays **Coming soon** underneath and stays unlinked until an Apple listing is available. The options appear in that order in a row on wide screens and stack vertically on narrow screens.
 
+**The address Problem** illustrates why street addresses can be hard to share. **The words Solution** illustrates how words identify a point on the map. **Wolo Code Labels** shows an example door label. **App** shows the map and app illustrations. **Data use** explains optional sign-in and links to the **Wolo Code Privacy Policy** and **Wolo Code Terms of Use**. **Appendix** lists address capacity, grid resolution, and wordlist size, and links to the **Technical Paper**.
+
 ## GIS Integration Guide (marketing page)
 
 The `/gis_integration` page is linked from the site menu as **GIS integration**. **Schedule a meeting** opens the Google Calendar appointment page. **Download the PDF** saves `/gis-integration-guide.pdf` as `wolo-gis-and-location-platform-integration-guide.pdf`, which also links to the appointment page. **Discuss your integration** lists the details to share by email. The appointment scheduler also has a short URL at `/meet`.
