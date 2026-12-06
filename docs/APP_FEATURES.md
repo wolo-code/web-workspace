@@ -160,6 +160,7 @@ The map info window scrolls when its content exceeds the available width or heig
 - Shows sample input such as `Bengaluru cat apple tomato`. Choosing **Try: Bengaluru, India** pans to that sample and animates zoom-in to street level.
 - Links to:
   - About (`/about`) features the inline Wolo Code demo in Intro, with muted autoplay on scroll, a Sound Button, English captions, and a seek bar. The Sound Button sits beside the playback controls on wide screens and inside the upper-right corner on narrow screens. Visitors who prefer reduced motion can start playback manually.
+  - **About** presents **Get it on Google Play**, **Open web app**, and an **App Store** option marked **Coming soon** in **Intro** and again under **Get Wolo Code**. Both groups use a row on wide screens and a vertical stack on narrow screens.
   - App Launch (`/press_release/launch`): responsive Launch Illustration, fixed-width Wolo Code Examples, and Get the app link
   - Technical Paper (`/paper`): LaTeX-aligned Equations and Diagrams with dark-mode diagram contrast, linked References, and Download PDF with A. Process starting page two
   - Terms of use
