@@ -88,7 +88,7 @@ The Bottom Notification Bar (`#notification_bottom`) sits above modal dialogs an
 ## Map info window
 
 The map info window scrolls when its content exceeds the available width or height, keeping the Wolo Code and location actions accessible on macOS Safari and in small map views.
-Long-pressing the external maps button in the Map View info window copies the Wolo Code jump link as plain text, including its trailing slash. Direct Wolo Code links open Map View with the **Address Preview** modal already visible. The Close button is centered 20 px below the modal. The decoded address is vertically centered within the four-line area between the down arrow and Go, and longer addresses scroll within that area. The trailing-slash variant is called **External Map Redirect**. It uses the same modal with a Stop button and the page-wide loader visible above the overlay. The External map control in profile settings chooses where these links and other external map actions open.
+Long-pressing the external maps button in the Map View info window copies the Wolo Code jump link as plain text, including its trailing slash. Standard and satellite Wolo Code links open **Address Preview** over **Map View**. A trailing period in the path opens **Map View** directly at the **Location Wolo Marker** and **Location Wolo Label View**. **Address Preview** keeps the three grid words on one line and reduces their size only when they exceed the available width. The Close button is centered 20 px below the modal. The decoded address is vertically centered within the four-line area between the down arrow and Go, and longer addresses scroll within that area. The trailing-slash variant is called **External Map Redirect**. It uses the same modal with a Stop button and the page-wide loader visible above the overlay. The External map control in profile settings chooses where these links and other external map actions open.
 
 On narrow screens, Address Preview and External Map Redirect keep the Wolo logo at the top and the page footer at the bottom. The Code wordmark sits near the base of the Wolo wordmark, as in the Info modal. In light mode, the Close button has a tinted fill, visible outline, and dark teal icon against the white background.
 
@@ -172,13 +172,13 @@ The Wolo Code Scan Dialog reads landscape labels from native camera pixels and c
 
 ## Site Header
 
-The **Header Slogan** reads **Word-Based Address** and links to the app.
+The **Header Slogan** reads **digital words address** and links to the app. The app's **Info Headline** uses the same slogan and links to **About**.
 
 ## About
 
-The **About Title Illustration** is a compact graphic under **Get Wolo Code**. It displays **Word-Based Address** beneath the Wolo Code logo.
+The **About Title Illustration** is a compact graphic under **Get Wolo Code**. It displays **digital words address** beneath the Wolo Code logo.
 
-The `/about` marketing page is linked as **About**. Its opening heading is **Share a precise spot with a few words.** The opening copy explains the city or region reference and three-word format and tells visitors they can create and open codes without signing in. The **Lalbagh Sample Code** displays `\ Bengaluru leopard lotus guitar /` as plain text inside the sample block. The separate **Try Lalbagh Glass House** link below the block opens its **Address Preview**.
+The `/about` marketing page is linked as **About**. Its opening heading is **Share a precise spot with a few everyday words**, set across two lines in a wider text column. The opening copy introduces the three words first, then explains how to share a code or open one you receive. The **Lalbagh Sample Code** shows `\ Bengaluru` above `leopard lotus guitar /`, with the city and first word left-aligned. The separate **Try Lalbagh Glass House** link opens the **Location Wolo Marker** directly in **Map View**.
 
 The **Wolo Code demo** sits beside the opening text on wide screens and below it on narrow screens. The portrait player has a poster, playback controls, and English captions. Its **Seek Bar** lets visitors skip to any point in the short. It starts muted once half the video is visible, subject to browser autoplay settings and the visitor's reduced-motion preference. The **Sound Button** shows a white speaker on a gray circle, with a cross when muted. On wide screens it sits outside the right edge, 14 px above the video's bottom edge, to align with the playback controls. On narrow screens it sits inside the upper-right corner. Its label is **Unmute** or **Mute**, depending on the player's sound state.
 
@@ -190,7 +190,7 @@ The **Wolo Code demo** sits beside the opening text on wide screens and below it
 
 ## Slide
 
-**Slide** (`/slide`) retains the original illustrated **About** page, including the full-width **About Title Illustration**, **Intro**, the **Wolo Code demo**, the illustrated sections, **Data use**, **Appendix**, and **Get Wolo Code**. Its **Page Navigation** links back to **About** and forward to **FAQ**.
+**Slide** (`/slide`) retains the illustrated **About** layout with the full-width **About Title Illustration**, **Intro**, the illustrated sections, **Data use**, **Appendix**, and **Get Wolo Code**. The **Wolo Code demo** appears on **About** only. **Page Navigation** links back to **About** and forward to **FAQ**.
 
 ## GIS Integration Guide (marketing page)
 
@@ -202,7 +202,7 @@ The `/gis_integration` page is linked from the site menu as **GIS integration**.
 
 ## App Launch
 
-The **Launch Headline** reads **Word-Based Address**. The **Launch Illustration** and **Wolo Code Examples** appear in the hero on `/press_release/launch`. On narrow screens the illustration sits above the introduction and the **Get the app** link. Every example uses three equally wide word tiles with a faint background.
+The **Launch Headline** reads **digital words address**. The **Launch Illustration** and **Wolo Code Examples** appear in the hero on `/press_release/launch`. On narrow screens the illustration sits above the introduction and the **Get the app** link. Every example uses three equally wide word tiles with a faint background.
 
 ## Technical Paper
 
