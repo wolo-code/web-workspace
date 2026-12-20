@@ -178,7 +178,7 @@ The **Header Slogan** reads **digital words address** and links to the app. The 
 
 The **About Title Illustration** is a theme-aware lockup under **Get Wolo Code** displaying the Wolo Code logo and **digital words address** beneath it.
 
-The **About Headline** on `/about` reads “Share any spot in your city with three everyday words”. The **Address Comparison** shows the street address near Lalbagh Glass House on the left and the text code `\ Bengaluru leopard lotus guitar /` on the right. Bengaluru sits above the words in the same two-line format as **Real Wolo Code examples**. The arrow points down on narrow screens, where the address appears above the code. Both versions appear together without waiting for an animation.
+The **About Headline** on `/about` reads “Share any spot in your city with three everyday words”. The **Address Comparison** shows the street address near Lalbagh Glass House on the left and the text code `\ Bengaluru leopard lotus guitar /` on the right. The **Street address** and **Wolo Code** headings share a row above the two columns. **Wolo Code** sits outside the rounded panel. Bengaluru sits above the words in the same two-line format as **Real Wolo Code examples**. The arrow points down on narrow screens, where the address appears above the code. Both versions appear together without waiting for an animation.
 
 **“Meet me at pillar #11”** introduces the idea of giving each spot a number and sharing the city and three words to find it on a map.
 
@@ -190,7 +190,7 @@ The 35-second portrait **Wolo Code demo** opens with pillar #11 before showing h
 
 The **Demo Frame** uses the **Demo Thumbnail** as the poster and embedded MP4 cover. The **Demo Captions Strip** displays English WebVTT captions under the video. With JavaScript, the **Demo Controls Bar** replaces native controls with the **Play/Pause Button**, **Seek Bar**, **Time Readout**, **Captions Button** and **Sound Button**. The **Video Play Overlay** appears when paused. Muted autoplay starts once half the video is visible, subject to browser settings and reduced-motion preferences.
 
-**Key Highlights** presents four tiles in two columns below **Ways to use Wolo Code**, stacking on small screens. **About 2 m apart**, **Works offline**, **No sign-in required** and **No street address needed** cover spacing, offline access, account requirements and how to share an outdoor meeting spot.
+**Key Highlights** presents three tiles below **Ways to use Wolo Code**, stacking on small screens. **Meter-level accuracy** covers nearby locations and GPS accuracy. **Works offline** explains when saved city data is available. **Easy to share by phone** explains how familiar words help avoid mishearing and repetition.
 
 **Real Wolo Code examples** lists three verified city and regional codes in separate rows (**Giga Texas — Door**, **Boudhanath Stupa — SE 2nd Level corner**, and **Everest Base Camp** using `Nepal 35`), each with an aligned code lockup, **Copy Example Button**, and **Open on map** link. On narrow screens both actions sit at the far right beside the place name, with the code below across the full row. **Wolo Code Labels** and **App** occupy a separate pair of tinted tiles below the example list. They sit side by side on wide screens and stack on narrow screens. Matching **Showcase Media Frames** align the illustrations directly beneath the headings, followed by descriptions with links to **Labels** (`/labels`), the label maker (`/label`), the web app (`/`), and **Features** (`/features`). The **Illustrated Overview Callout** links via **View the illustrated version** to **Slide**. **How the grid adds up** shows how the three dictionary indices give the middle pillar its illustrative number and displays the three grid metrics (1,073,741,824 combinations per reference, ~2 m spacing, and 1,024 words in the **public wordlist**) along with links to **FAQ**, **GIS integration guide**, and **Technical Paper**.
 
@@ -208,7 +208,7 @@ The `/gis_integration` page is linked from the site menu as **GIS integration**.
 
 ## Site Footer
 
-**Updated** is right-aligned in the shared footer across marketing pages.
+**Updated** is right-aligned in the shared footer across marketing pages. **Open web app** sizes to its globe and full label, including when the app options stack on narrow screens.
 
 ## App Launch
 
