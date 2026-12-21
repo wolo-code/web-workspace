@@ -178,7 +178,7 @@ The **Header Slogan** reads **digital words address** and links to the app. The 
 
 The **About Title Illustration** is a theme-aware lockup under **Get Wolo Code** displaying the Wolo Code logo and **digital words address** beneath it.
 
-The **About Headline** on `/about` reads “Share any spot in your city with three everyday words”. The **Lalbagh Hero** marks four gates in an illustrated aerial view of Lalbagh Botanical Garden. It asks which gate to meet at and explains how to share a precise spot.
+The **About Headline** on `/about` reads “Share any spot in your city with three everyday words”. The **Lalbagh Hero** shows four gates in an illustrated aerial view of Lalbagh Botanical Garden. The east and west gates angle inward, clear of the road. One marker points to the path beside the Glass House. It asks which gate to meet at and explains how to share a precise spot.
 
 The **Address Comparison** shows the street address near Lalbagh Glass House on the left and the text code `\ Bengaluru leopard lotus guitar /` on the right. The **Street address** and **Wolo Code** headings share a row above the two columns. **Wolo Code** sits outside the rounded panel. Bengaluru sits above the words in the same two-line format as **Real Wolo Code examples**. The arrow points down on narrow screens, where the address appears above the code. Both versions appear together without waiting for an animation.
 
