@@ -1,5 +1,7 @@
 # App sections
 
+In **Labels**, each **Label Card** starts with the place title and its **Label Permalink**. **Label Previews** sit beside **Label Details** and **Label Links** on desktop and stack above them on mobile. **Label Links** offers **Open location**, **Open dynamic label**, and **Open code-only variant** where available. **Dynamic URLs** expands to show the full **Dynamic label URL** and **Dynamic code variant URL** as wrapping links. **Label Card** surfaces follow the theme and **Label Previews** are centered on white. **Copy Label Details** copies the title, details, and links. It appears on hover or keyboard focus and stays visible on touch. **Collapse All / Expand All** toggles the gallery between title-only rows and full cards. Each **Label Disclosure** uses a dotted rule and a plus or minus to toggle its card.
+
 ## Technical Paper
 
 The Technical Paper shows city, region, and precision codes between a backslash and a forward slash. **Download PDF** opens the IEEE-formatted edition. The web edition shows the intermediate calculations in **Worked example** under **Precision Wolo Code**.
