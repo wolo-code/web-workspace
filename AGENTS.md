@@ -19,6 +19,10 @@
 - Update the docs/APP_FEATURES doc when applicable
 - Do not edit files in `public/` and `interim/` for source changes; they are generated/rebuilt before deployment.
 
+## macOS browser automation
+
+Chrome launches from Codex / ChatGPT's restricted sandbox can terminate within approximately 0.4 seconds. The observed crash report identified coalition `com.openai.codex` and responsible process `ChatGPT`, with `HIServices` aborting in `TransformProcessType` → `_RegisterApplication`. This is consistent with macOS blocking sandboxed GUI application registration with LaunchServices and WindowServer. Use an already-connected browser through Computer Use or a non-GUI renderer when appropriate, and avoid repeated sandboxed Chrome launches.
+
 ## About video
 
 - Read `site/project/tools/about-demo/README.md` before rendering. Older scripts recreate earlier cuts and can erase the Creator Introduction. Probe each current master separately. At 30 fps the portrait has 1,800 frames and the wide edition has 1,801. Preserve each duration, audio sync and external WebVTT timing.
