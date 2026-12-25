@@ -19,6 +19,14 @@
 - Update the docs/APP_FEATURES doc when applicable
 - Do not edit files in `public/` and `interim/` for source changes; they are generated/rebuilt before deployment.
 
+## About video
+
+- Read `site/project/tools/about-demo/README.md` before rendering. Older scripts recreate earlier cuts and can erase the Creator Introduction. Probe each current master separately. At 30 fps the portrait has 1,800 frames and the wide edition has 1,801. Preserve each duration, audio sync and external WebVTT timing.
+- For the Creator Introduction, track the eyes against surrounding facial features and blend in floating point before clipping to byte values. Inspect consecutive frames through the blink in both crops for jumps, frozen eyes and bright pixels.
+- Listen to the encoded Demo Soundtrack across the handoff from the creator through “Meet me at the park” to the next narrator. Compare speech levels, tone, pauses and clicks. Keep processing local to the intended phrases and verify both editions share the same audio.
+- Match the wide Lalbagh Hero and Airport Drop-off headings to the portrait opening’s SF Bold quotation marks. Check the Demo Thumbnail and Demo Captions Strip too. Inspect the Glass House Marker from the pillar fade through the Call Transition. It rises from the point as the dotted line extends. On the Demo End Card, keep Get it on Google Play free of sparkles throughout.
+- Decode both finished videos, inspect transitions and sync the wide MP4, JPEG and WebVTT in `exports/`. After an authorized site push, check the automatic production bake before starting another. Verify the media URLs served by `https://wolo.codes/about` against the local masters.
+
 ## Technical Paper PDF
 
 - After changing the paper or any figure, rebuild the PDF, inspect the changed page, and refresh the site resource aliases and the generated outputs for each affected site or hosting build.
