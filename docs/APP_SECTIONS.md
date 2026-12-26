@@ -176,9 +176,11 @@ The **Header Slogan** reads **digital words address** and links to the app. The 
 
 ## Labels
 
+The **label maker** uses **Previous Label Style** and **Next Label Style** arrows to cycle between full and code-only previews and update the URL. The arrows sit below the preview on narrow screens.
+
 The **Labels** gallery and **label maker** display the city directly above the first word with matching left edges. The opening backslash sits to the left of the city. Both the full label and code-only variants use this alignment in previews and downloads.
 
-In **Labels**, each **Label Card** starts with the place title and its **Label Permalink**. **Label Previews** sit beside **Label Details** and **Label Links** on desktop and stack above them on mobile. **Label Links** offers **Open location**, **Open dynamic label**, and **Open code-only variant** where available. **Dynamic URLs** expands to show the full **Dynamic label URL** and **Dynamic code variant URL** as wrapping links. **Label Card** surfaces follow the theme and **Label Previews** are centered on white. **Copy Label Details** copies the title, details, and links. It appears on hover or keyboard focus and stays visible on touch. **Collapse All / Expand All** toggles the gallery between title-only rows and full cards. Each **Label Disclosure** uses a dotted rule and a plus or minus to toggle its card.
+In **Labels**, each **Label Card** starts with the place title and its **Label Permalink**. **Label Previews** sit beside **Label Details** and **Label Links** on desktop and stack above them on mobile. **Label Links** offers **Open location**, **Open dynamic label**, and **Open code-only variant** where available. **Dynamic URLs** expands to show the full **Dynamic label URL** and **Dynamic code variant URL** as wrapping links. **Label Card** surfaces follow the theme and **Label Previews** are centered on white. **Copy Label Details** copies the title, details, and links. It appears on hover or keyboard focus and stays visible on touch. **Collapse All / Expand All** uses inward and outward chevrons with accessible names and tooltips to toggle all cards. Each **Label Disclosure** uses a dotted rule and a plus or minus to toggle its card.
 
 ## About
 
