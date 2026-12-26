@@ -176,7 +176,7 @@ The **Header Slogan** reads **digital words address** and links to the app. The 
 
 ## Labels
 
-The **label maker** uses **Previous Label Style** and **Next Label Style** arrows to cycle between full and code-only previews and update the URL. The arrows sit below the preview on narrow screens.
+The **label maker** uses **Previous Label Style** and **Next Label Style** arrows to cycle between full and code-only previews and update the URL. The arrows sit below the preview on narrow screens. Both arrows and the **Download PNG**, **Copy text** and **Edit label** buttons show a circular background and border only on hover. Keyboard focus retains a visible outline.
 
 The **Labels** gallery and **label maker** display the city directly above the first word with matching left edges. The opening backslash sits to the left of the city. Both the full label and code-only variants use this alignment in previews and downloads.
 
