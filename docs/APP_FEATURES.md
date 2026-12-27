@@ -181,7 +181,7 @@ The map info window scrolls when its content exceeds the available width or heig
   - Social pages
 - Shows the first-run cookie/privacy notice on the app home page. Direct Wolo Code, coordinate and route links open their destination without the intro or automatic icon guide. The Info dialog still provides the privacy policy and manual guide.
 - Shows unsupported browser warning.
-- **Unexpected Error Dialog** starts **Crash Reload Countdown** on the first visible crash prompt in a tab. After five seconds, it clears browser caches and reloads once. A repeated crash offers **Clear cache & reload** and the support contact. Using manual reload or opening the stack trace stops the countdown.
+- **Unexpected Error Dialog** starts **Crash Reload Countdown** on the first visible crash prompt in a tab. After five seconds, it clears browser caches and reloads once. A repeated crash offers **Clear cache & reload** and the support contact. Using manual reload or opening the stack trace stops the countdown. Injected `WebViewJavascriptBridge` lookup errors bypass the prompt and Sentry reporting.
 - In Map View and Wolo Code Input View, press and hold the Wolo logo to clear the app cache and reload. The logo disables the iOS Safari touch callout so the link preview does not intercept the gesture.
 - Reports exceptions to Sentry. Hosting deploy and native bake refuse HTML whose `integrity` hashes do not match the current CDN bytes.
 - Uses Firebase Analytics, Firebase Performance, and Cloudflare analytics. Production Hosting deploys purge the `wolo.codes` Cloudflare zone; development deploys purge `https://dev.wolo.codes` so stale HTML cannot linger on covers and JSON.

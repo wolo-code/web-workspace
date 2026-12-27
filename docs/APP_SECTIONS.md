@@ -36,7 +36,7 @@ The **Info Code Reference Note** in **Info Full View** appears below the City an
 
 ## Unexpected Error Dialog
 
-**Crash Reload Countdown** starts at five seconds when the first crash prompt in a tab becomes visible. The app clears its cache and reloads once. If the crash returns, the dialog shows **Clear cache & reload** and the support contact. Manual reload or opening the stack trace stops the countdown.
+**Crash Reload Countdown** starts at five seconds when the first crash prompt in a tab becomes visible. The app clears its cache and reloads once. If the crash returns, the dialog shows **Clear cache & reload** and the support contact. Manual reload or opening the stack trace stops the countdown. Injected `WebViewJavascriptBridge` lookup errors do not trigger the **Unexpected Error Dialog** or its countdown.
 
 ## Map View: camera navigation
 
