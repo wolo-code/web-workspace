@@ -212,6 +212,8 @@ About links use colour and weight without underlining. An outward arrow marks th
 
 ## Features
 
+The **Features** gallery pairs **Encode** and **Decode** around Lalbagh Glass House, then shows the printed label in **Labels** and **Scan Wolo Code**. **Works offline** diagrams cached resources, **Address book** illustrates saved places, **Change city** connects two reference cities to one pin, and **Add city** illustrates a city request. Cards reflow into a single column on narrow screens.
+
 **Scan Wolo Code** on `/features` explains the human-readable QR code analogy and describes camera and photo scanning, reviewing the city, words and address details, opening the map and saving to the address book.
 
 ## Slide
