@@ -212,7 +212,7 @@ About links use colour and weight without underlining. An outward arrow marks th
 
 ## Philosophy
 
-The **Philosophy** page at `/philosophy` introduces **A common language for locations** and presents **Free by principle**, **Neutral by design**, **Rooted in geography**, **Transparent by design**, **Freedom of use**, and **Adoption before monetisation**. The principle headings and text sit side by side on wide screens and stack on narrow screens. The opening and the **Philosophy Pledge** use theme-aware tinted panels. The technical paper, public wordlist and label examples are linked from the relevant principles.
+The **Philosophy** page at `/philosophy` introduces **A common language for locations** and presents **Free by principle**, **Neutral by design**, **Rooted in geography**, **Transparent by design**, **Freedom of use**, and **Adoption before monetisation**. The opening pairs a meeting at a park with the **Park Bridge Illustration**, which moves below the text on narrow screens. The six numbered principles place headings beside their explanations on wide screens and above them on narrow screens. The **Philosophy Pledge** closes the page in two colours on deep teal. The technical paper, public wordlist and label examples are linked from the relevant principles.
 
 The **Site Menu** includes **Philosophy** immediately after **About**. **Page Navigation** places **Philosophy** between **Features** and **GIS integration guide**, with a typographic **Philosophy Navigation Tile** reading “Every place deserves an address.”
 

@@ -214,7 +214,7 @@ Core backend resources already used or planned by the iOS app:
 
 ### 13. Site chrome (Cutie)
 
-- The **Philosophy** marketing page (`/philosophy`) explains Wolo Code’s six guiding principles and its commitment to universal location communication. It links to the technical paper, public wordlist, and label examples, and is available through the Site Menu and Page Navigation.
+- The **Philosophy** marketing page (`/philosophy`) uses an illustrated meeting at a park to explain why sharing a place should be as easy as sharing a time. Six numbered principles and the Philosophy Pledge describe Wolo Code’s commitments. It links to the technical paper, public wordlist, and label examples, and is available through the Site Menu and Page Navigation.
 
 - Header theme menu (light / dark / system). Downloads live in the site menu, not the header. The footer has store badges and wolo.codes/get, not a download icon.
 - Opening the site menu from a long article slides the article out first (full height). After that slide, the frame settles so the footer sits at the bottom of the shorter menu page. The footer then fades and moves in from below. Height is flex-column, not a measured canvas/min-height.
