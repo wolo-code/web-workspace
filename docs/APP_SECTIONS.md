@@ -210,6 +210,12 @@ The **Demo Frame** uses the **Demo Thumbnail** as its poster. The portrait and w
 
 About links use colour and weight without underlining. An outward arrow marks the **public wordlist**. The **Address Note** immediately below **Real Wolo Code examples** uses the full content width and wraps naturally. It explains that Wolo Code complements a complete address and links to **Labels** for examples that include both. **Data use** closes **About** with paler grey disclaimer text and subdued links in both themes just above **Page Navigation**, explaining optional sign-in and linking to the **Wolo Code Privacy Policy** and **Wolo Code Terms of Use**. In **Page Navigation**, the **Labels Navigation Tile** shows the Lalbagh Glass House label. The **Technical Paper Navigation Tile** fills the frame with a centered crop. **Page Navigation** uses the original **About Title Illustration** on the tile that links to **Slide**.
 
+## Philosophy
+
+The **Philosophy** page at `/philosophy` introduces **A common language for locations** and presents **Free by principle**, **Neutral by design**, **Rooted in geography**, **Transparent by design**, **Freedom of use**, and **Adoption before monetisation**. The principle headings and text sit side by side on wide screens and stack on narrow screens. The opening and the **Philosophy Pledge** use theme-aware tinted panels. The technical paper, public wordlist and label examples are linked from the relevant principles.
+
+The **Site Menu** includes **Philosophy** immediately after **About**. **Page Navigation** places **Philosophy** between **Features** and **GIS integration guide**, with a typographic **Philosophy Navigation Tile** reading “Every place deserves an address.”
+
 ## Features
 
 The **Features** gallery pairs **Encode** and **Decode** around Lalbagh Glass House, then shows the printed label in **Labels** and **Scan Wolo Code**. **Works offline** diagrams cached resources, **Address book** illustrates saved places, **Change city** connects two reference cities to one pin, and **Add city** illustrates a city request. Cards reflow into a single column on narrow screens. The graphics pair the About marker with the code in opposite directions, frame the scan with four corners, overlay a disconnected Wi-Fi symbol on cached items, depict a bound address book and compare overlapping city coverage with a spot outside both ranges.
