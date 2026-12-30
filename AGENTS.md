@@ -16,6 +16,7 @@
 - Keep a tabbed modal's top edge, width, and shared controls fixed when switching tabs. Let its height adapt below the fixed top edge as content changes.
 - Keep commits atomic: each commit should contain one coherent behavior or documentation change, and unrelated files should be committed separately.
 - When a coherent piece of work is complete, **commit it immediately** in every affected nested repo (`app/project`, `site/project`, `site/project/root/Framework`, aggregator `D:\Wolo\Web`, and others only if they actually changed). Do not wait for the user to ask, and do not only suggest a message. First line is the summary; following lines explain why. Do not push unless asked. Skip `public/`, `interim/`, `.playwright-cli/`, and secrets.
+- Before pushing `site/project` (or any repo with submodules), check whether a submodule pointer (especially `site/project/root/Framework`, which may be on a detached `HEAD`) references commits not yet on its remote. Push the submodule commits to `origin/main` first so `wolo-code/web-public`'s **Bake and publish** workflow can fetch the referenced commit.
 - Update the docs/APP_FEATURES doc when applicable
 - Do not edit files in `public/` and `interim/` for source changes; they are generated/rebuilt before deployment.
 
