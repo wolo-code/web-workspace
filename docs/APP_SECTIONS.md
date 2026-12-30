@@ -172,7 +172,7 @@ The Wolo Code Scan Dialog reads landscape labels from native camera pixels and c
 
 ## Site Header
 
-The **Header Slogan** reads **digital words address** and links to the app. The app's **Info Headline** uses the same slogan and links to **About**. On wide screens (769px and up), scrolling past the **Site Header** switches it into a compact 56px fixed bar that stays hidden while scrolling down and reveals when scrolling up, opening the **Site Menu** or theme menu, or focusing a header control. It reserves the full header height on the page wrapper to prevent layout jumps and adapts to light and dark modes.
+The **Header Slogan** reads **digital words address** and links to the app. The app's **Info Headline** uses the same slogan and links to **About**. On wide screens (769px and up), scrolling past the **Site Header** switches it into a compact 56px fixed bar with a full-width backdrop that keeps the **Header Slogan**, logo, **Site Menu** button, and right-side controls at their original horizontal positions. It stays hidden while scrolling down and reveals when scrolling up, opening the **Site Menu** or theme menu, or focusing a header control, reserving the full header height on the page wrapper to prevent layout jumps and adapting to light and dark modes.
 
 ## Labels
 
